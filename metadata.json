@@ -1,0 +1,6 @@
+{
+  "name": "Creative Agency Portfolio & Pitch Deck",
+  "description": "An interactive, beautiful, and highly polished agency portfolio and pitch deck with dynamic color theme options and dual-view presentation modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
